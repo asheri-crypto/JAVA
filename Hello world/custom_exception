@@ -1,0 +1,21 @@
+package com.lala;
+
+import java.util.Scanner;
+
+public class AgeMain {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        int age;
+        System.out.println("Enter your age: ");
+        age = sc.nextInt();
+        try {
+            if (age < 18) {
+                throw new AgeException("Age is less than 18 so you are not eligible to enter");
+            }
+        }
+        catch (AgeException e){
+            system.out.println(e);
+        }
+    }
+}
